@@ -65,3 +65,25 @@ export function textsOf(html: string, tag: string): string[] {
   );
   return (elements ?? []).map(textOf);
 }
+
+/** The `<main>` element of a page: what the page shows besides the header and the footer. */
+export function mainOf(html: string): string {
+  const main = html.match(/<main\b[\s\S]*<\/main>/);
+  if (!main) throw new Error('The page has no <main> element.');
+  return main[0];
+}
+
+/** The links, in the order of the page, each with its text and its attributes. */
+export function linksOf(
+  html: string
+): { text: string; attributes: Record<string, string> }[] {
+  return (html.match(/<a\b[^>]*>[\s\S]*?<\/a>/g) ?? []).map((element) => {
+    const attributes: Record<string, string> = {};
+    const tag = element.slice(0, element.indexOf('>'));
+    (tag.match(/[\w-]+="[^"]*"/g) ?? []).forEach((attribute) => {
+      const equals = attribute.indexOf('=');
+      attributes[attribute.slice(0, equals)] = attribute.slice(equals + 2, -1);
+    });
+    return { text: textOf(element), attributes };
+  });
+}
