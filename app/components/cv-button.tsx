@@ -1,22 +1,20 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { ButtonLink } from '@/app/components/button-link';
 
-export async function CVButton({ locale }: { locale: string }) {
-    setRequestLocale(locale);
-    const t = await getTranslations('info');
+interface Props {
+  locale: string;
+  variant?: 'primary' | 'secondary';
+}
 
-    const cvFileName = `CV-Pierre-Payet-fullstack-software-engineer-${locale === 'fr' ? "FR" : "EN"}.pdf`;
+export async function CVButton({ locale, variant }: Props) {
+  setRequestLocale(locale);
+  const t = await getTranslations('info');
 
-    return (
-        <a
-            href={`/cv/${cvFileName}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group bg-slate-950 hover:bg-slate-800 transition-colors inline-block font-mono text-xs font-semibold rounded-full px-8 py-3 text-white"
-        >
-            {t('viewCV')}{' '}
-            <span className="inline-block group-hover:translate-x-2 transition-transform">
-                →
-            </span>
-        </a>
-    )
+  const cvFileName = `CV-Pierre-Payet-fullstack-software-engineer-${locale === 'fr' ? 'FR' : 'EN'}.pdf`;
+
+  return (
+    <ButtonLink href={`/cv/${cvFileName}`} variant={variant} newTab>
+      {t('viewCV')}
+    </ButtonLink>
+  );
 }

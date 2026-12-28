@@ -25,6 +25,28 @@
   }
 }
 
+/* Set here once, so that no link or button can be without a visible focus. */
+@layer base {
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--color-slate-950);
+    outline-offset: 2px;
+  }
+}
+
+/* Outside the layers, so that it wins over the transition and translate utilities. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::after,
+  ::before {
+    transition: none;
+  }
+
+  .group:hover .transition-transform {
+    translate: none;
+  }
+}
+
 @utility font-thin {
   font-weight: unset;
   font-variation-settings: 'wght' 100;
