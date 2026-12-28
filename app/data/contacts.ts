@@ -1,3 +1,5 @@
+export const maltUrl = 'https://www.malt.fr/profile/pierrepayet';
+
 const contacts: Array<{
   method: string;
   link: string;
@@ -10,7 +12,7 @@ const contacts: Array<{
   },
   {
     method: 'Malt',
-    link: 'https://www.malt.fr/profile/pierrepayet',
+    link: maltUrl,
     label: 'pierrepayet',
   },
   {

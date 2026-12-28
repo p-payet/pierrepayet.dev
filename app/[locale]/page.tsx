@@ -6,12 +6,18 @@ import { Avatar } from '@/app/components/avatar';
 import { type Locale } from '@/i18n/config';
 import { ButtonLink } from '@/app/components/button-link';
 import { CVButton } from '@/app/components/cv-button';
+import { MethodRow } from '@/app/components/method-row';
+import { Testimonial } from '@/app/components/testimonial';
+import clients from '@/app/data/clients';
+import { maltUrl } from '@/app/data/contacts';
+import testimonials from '@/app/data/testimonials';
 
 type Props = {
   params: Promise<{ locale: Locale }>;
 };
 
 const tags = ['stack', 'craft', 'agents'] as const;
+const methodRows = ['craft', 'agents', 'ownership'] as const;
 
 export default async function Home({ params }: Props) {
   const { locale } = await params;
@@ -53,6 +59,59 @@ export default async function Home({ params }: Props) {
           <ButtonLink href={`/${locale}/contact`}>{t('contactMe')}</ButtonLink>
           <CVButton locale={locale} variant="secondary" />
         </div>
+      </section>
+
+      <section>
+        <p
+          id="clients"
+          className="font-mono text-xs font-semibold text-slate-600"
+        >
+          {t('clients')}
+        </p>
+        {/* The lines between the cells are the background, seen through the gaps. */}
+        <ul
+          aria-labelledby="clients"
+          className="mt-3.5 grid grid-cols-2 sm:grid-cols-3 gap-px overflow-hidden rounded-xl border border-slate-300 bg-slate-300"
+        >
+          {clients.map((client) => (
+            <li
+              key={client}
+              className="px-3 py-4 bg-slate-50 text-center text-[15px] font-semibold tracking-[-0.01em] text-slate-800"
+            >
+              {client}
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mt-4">
+        <SectionTitle>{t('method.title')}</SectionTitle>
+        <div>
+          {methodRows.map((row) => (
+            <MethodRow key={row} translationKey={row} />
+          ))}
+        </div>
+        <ButtonLink href={`/${locale}/info`} className="mt-8">
+          {t('method.background')}
+        </ButtonLink>
+      </section>
+
+      <section className="mt-4">
+        <SectionTitle>{t('testimonials.title')}</SectionTitle>
+        <Testimonial translationKey={testimonials.featured} featured />
+        <div className="mt-8 grid grid-cols-[repeat(auto-fit,minmax(min(260px,100%),1fr))] gap-x-8 gap-y-6">
+          {testimonials.others.map((testimonial) => (
+            <Testimonial key={testimonial} translationKey={testimonial} />
+          ))}
+        </div>
+        <ButtonLink
+          href={maltUrl}
+          variant="secondary"
+          external
+          className="mt-8"
+        >
+          {t('testimonials.readOnMalt')}
+        </ButtonLink>
       </section>
 
       <section className="mt-4">

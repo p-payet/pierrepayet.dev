@@ -15,6 +15,42 @@
     },
     "intro": "L'ingénierie logicielle ne se résume pas à écrire du code\u00a0: il s'agit avant tout de répondre à des besoins concrets. Je conçois des solutions sur mesure, robustes et évolutives, en plaçant les enjeux métier au cœur des choix techniques. J'applique les principes du Software Craftsmanship au développement assisté par IA, en intégrant des agents à chaque étape du cycle de développement.",
     "contactMe": "Me contacter",
+    "clients": "J'ai livré pour",
+    "method": {
+      "title": "Ma façon de travailler",
+      "craft": {
+        "title": "Le craft comme cadre",
+        "text": "Domain-Driven Design, architecture hexagonale, Test-Driven Development. Je cherche à concevoir des architectures et du code de qualité, faciles à faire évoluer, avec des conventions claires pour les humains comme pour les agents.",
+        "proof": "Club de lecture hebdomadaire autour du Software Craftsmanship, animé chez Inicio."
+      },
+      "agents": {
+        "title": "Des agents IA sur rails",
+        "text": "Chaque tâche suit un processus défini, de la recherche à la pull request. Les décisions structurantes restent humaines, et rien n'est livré sans passer des vérifications déterministes\u00a0: lint, typage, tests, build.",
+        "proof": "<strong>hx</strong>, mon harness personnel que j'utilise avec Claude Code\u00a0: plus de 90 exécutions ayant abouti à des changements intégrés."
+      },
+      "ownership": {
+        "title": "Une prise en charge de bout en bout",
+        "text": "Du recueil du besoin à la mise en production, en lien direct avec les équipes produit, design et métier. L'IA accélère l'exécution, mais ne remplace ni mon expertise ni mon jugement ni ma validation.",
+        "proof": "Chez Inicio\u00a0: réduction du temps de chargement de la page produit principale, d'environ 4 secondes à moins d'une seconde."
+      },
+      "background": "Mon parcours et mes expériences"
+    },
+    "testimonials": {
+      "title": "Ce qu'en disent mes clients",
+      "klee": {
+        "quote": "<mark>«\u00a0</mark>Il a su s'intégrer à l'équipe agile, s'approprier ce projet complexe (multi techno, déploiement lourd, système en production avec des milliers d'utilisateurs quotidiens), réaliser ses développements en posant des questions pertinentes et avec un très bon niveau de qualité.<mark>\u00a0»</mark>",
+        "caption": "Boris, Klee Conseil et Intégration · mission Métropole de Lyon · nov. 2023"
+      },
+      "tao": {
+        "quote": "<mark>«\u00a0</mark>Le code de Pierre est propre et bien commenté, il met un point d'honneur à aller au bout des choses et à s'adapter aux changements de directions.<mark>\u00a0»</mark>",
+        "caption": "Tao, client Malt · janv. 2022"
+      },
+      "singleQuote": {
+        "quote": "<mark>«\u00a0</mark>Respect du cahier des charges et des délais, communication régulière sur l'avancement, qualité du code au rendez-vous […]. Bref, Pierre a fourni un travail irréprochable de A à Z.<mark>\u00a0»</mark>",
+        "caption": "Boris, Single Quote · nov. 2021"
+      },
+      "readOnMalt": "Lire les avis sur Malt"
+    },
     "articles": "Articles",
     "allArticles": "Tous les articles"
   },

@@ -15,6 +15,42 @@
     },
     "intro": "Software engineering is not just about writing code: above all, it is about meeting real needs. I design tailor-made, robust and scalable solutions, putting business concerns at the heart of technical choices. I apply the principles of Software Craftsmanship to AI-assisted development, bringing agents into every stage of the development cycle.",
     "contactMe": "Contact me",
+    "clients": "I've shipped for",
+    "method": {
+      "title": "How I work",
+      "craft": {
+        "title": "Craft as the framework",
+        "text": "Domain-Driven Design, hexagonal architecture, Test-Driven Development. I aim to design high-quality architectures and code that are easy to evolve, with clear conventions for humans and agents alike.",
+        "proof": "Weekly Software Craftsmanship book club, run at Inicio."
+      },
+      "agents": {
+        "title": "AI agents on rails",
+        "text": "Every task follows a defined process, from research to pull request. The structuring decisions stay human, and nothing ships without passing deterministic checks: lint, types, tests, build.",
+        "proof": "<strong>hx</strong>, my personal harness that I use with Claude Code: more than 90 runs that ended in merged changes."
+      },
+      "ownership": {
+        "title": "End-to-end ownership",
+        "text": "From gathering the need to production, working directly with product, design and business teams. AI speeds up execution, but replaces neither my expertise, nor my judgement, nor my validation.",
+        "proof": "At Inicio: load time of the main product page cut from about 4 seconds to under one second."
+      },
+      "background": "My background and experience"
+    },
+    "testimonials": {
+      "title": "What my clients say",
+      "klee": {
+        "quote": "<mark>“</mark>He fitted into the agile team, took ownership of this complex project (multiple technologies, heavy deployment, a production system with thousands of daily users), and delivered his work by asking relevant questions and with a very good level of quality.<mark>”</mark>",
+        "caption": "Boris, Klee Conseil et Intégration · Métropole de Lyon mission · Nov 2023 · Translated from French"
+      },
+      "tao": {
+        "quote": "<mark>“</mark>Pierre's code is clean and well commented; he makes a point of seeing things through and adapting to changes of direction.<mark>”</mark>",
+        "caption": "Tao, Malt client · Jan 2022 · Translated from French"
+      },
+      "singleQuote": {
+        "quote": "<mark>“</mark>Specifications and deadlines respected, regular communication on progress, code quality delivered […]. In short, Pierre did flawless work from A to Z.<mark>”</mark>",
+        "caption": "Boris, Single Quote · Nov 2021 · Translated from French"
+      },
+      "readOnMalt": "Read the reviews on Malt"
+    },
     "articles": "Articles",
     "allArticles": "All articles"
   },
