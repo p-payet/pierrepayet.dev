@@ -10,13 +10,12 @@
     "subtitle": "Fullstack Software Engineer - TypeScript / Node.js",
     "intro": "Le développement web, c'est bien plus que du code, c'est donner vie à des idées. Je conçois des solutions sur-mesure, robustes et évolutives, en plaçant toujours les besoins métier au cœur de chaque décision technique.",
     "moreInfo": "Plus d'information",
-    "latestArticles": "Derniers articles",
-    "viewMoreArticles": "Voir plus d'articles",
-    "latestLinkedIn": "Derniers posts LinkedIn"
+    "articles": "Articles",
+    "allArticles": "Tous les articles"
   },
-  "linkedinPosts": {
-    "superMalter": "De \"Super Malter\" à une nouvelle aventure chez Inicio.",
-    "gildedRose": "Publication de l'article sur le kata Gilded Rose."
+  "categories": {
+    "craft": "Craft",
+    "security": "Sécurité"
   },
   "info": {
     "title": "Information",

@@ -6,7 +6,10 @@ import { type Locale, defaultLocale } from '@/i18n/config';
 
 interface Post {
   meta: {
-    [key: string]: string;
+    [key: string]: string | undefined;
+    title: string;
+    summary: string;
+    category?: string;
   };
   slug: string;
   date: string;
@@ -76,7 +79,7 @@ const getPostFromFile = (filename: string, locale: Locale = defaultLocale): Post
   const { date, slug } = dateAndSlug;
 
   return {
-    meta: frontMatter,
+    meta: frontMatter as Post['meta'],
     content,
     slug,
     date,

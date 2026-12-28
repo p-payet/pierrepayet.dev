@@ -1,16 +1,7 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
-import { join } from 'node:path';
 import { test } from 'node:test';
 import { keyDifference, keysOf } from './helpers/keys.ts';
-
-const messages = (locale: string): object =>
-  JSON.parse(
-    readFileSync(
-      join(import.meta.dirname, '..', 'translations', `${locale}.json`),
-      'utf8'
-    )
-  );
+import { messages } from './helpers/translations.ts';
 
 test('a key that only one translation file has is named', () => {
   const fr = { home: { hero: { tags: { craft: 'Craft', security: 'Sécurité' } } } };
