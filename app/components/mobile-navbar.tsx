@@ -3,6 +3,7 @@
 import { useEffect, useRef, useCallback } from 'react';
 import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
+import { Brand } from './brand';
 import { LanguageSwitcher } from './language-switcher';
 
 export function MobileNavbar() {
@@ -46,11 +47,7 @@ export function MobileNavbar() {
 
   return (
     <header className="flex pt-5 pb-10 px-4 justify-between sm:hidden">
-      <Link href={menuItems[0].href} className="content-center">
-        <h1 className="text-base font-mono font-semibold text-slate-950">
-          {menuItems[0].title}
-        </h1>
-      </Link>
+      <Brand />
       <div className="flex items-center gap-2">
         <LanguageSwitcher />
         <label
