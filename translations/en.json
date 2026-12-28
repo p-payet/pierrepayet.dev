@@ -35,6 +35,24 @@
       },
       "background": "My background and experience"
     },
+    "projects": {
+      "title": "What I build",
+      "ecotrace": {
+        "name": "Ecotrace",
+        "preview": "Ecotrace preview: the environmental cost of a garment, before you buy it, with a grade from A to E",
+        "description": "A browser extension that shows the environmental cost of a garment on its product page: a letter from A to E, calculated with the official Ecobalyse method.",
+        "stack": "TypeScript · Svelte · WXT",
+        "status": "Live on Chrome and Firefox"
+      },
+      "hx": {
+        "name": "hx",
+        "diagram": "The steps of hx: spec, slices, implement, evaluate, ship, close, with a fix for as long as the verdict fails",
+        "caption": "↺ fix for as long as the verdict fails",
+        "description": "My personal harness, built as Claude Code skills. It takes a task to a pull request, evaluated by an independent agent against a <em>Definition of Done</em>, and logs every step to measure the workflow itself.",
+        "stack": "Claude Code · JavaScript · Shell",
+        "status": "Private repository for now"
+      }
+    },
     "testimonials": {
       "title": "What my clients say",
       "klee": {

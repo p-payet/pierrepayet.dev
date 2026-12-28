@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { getAllPosts } from '@/lib/articles';
 import { ArticleLink } from '@/app/components/article-link';
@@ -6,7 +7,9 @@ import { Avatar } from '@/app/components/avatar';
 import { type Locale } from '@/i18n/config';
 import { ButtonLink } from '@/app/components/button-link';
 import { CVButton } from '@/app/components/cv-button';
+import { HxDiagram } from '@/app/components/hx-diagram';
 import { MethodRow } from '@/app/components/method-row';
+import { ProjectCard } from '@/app/components/project-card';
 import { Testimonial } from '@/app/components/testimonial';
 import clients from '@/app/data/clients';
 import { maltUrl } from '@/app/data/contacts';
@@ -94,6 +97,26 @@ export default async function Home({ params }: Props) {
         <ButtonLink href={`/${locale}/info`} className="mt-8">
           {t('method.background')}
         </ButtonLink>
+      </section>
+
+      <section className="mt-4">
+        <SectionTitle>{t('projects.title')}</SectionTitle>
+        <div className="grid grid-cols-[repeat(auto-fit,minmax(min(260px,100%),1fr))] gap-4">
+          <ProjectCard translationKey="ecotrace" href="https://ecotrace.app">
+            <Image
+              className="aspect-[1200/630] w-full rounded-lg border border-slate-300 object-cover"
+              src="/projects/ecotrace-preview.png"
+              alt={t('projects.ecotrace.preview')}
+              width={1200}
+              height={630}
+              // Two cards side by side from 568px, one card as wide as the page below.
+              sizes="(min-width: 568px) 304px, calc(100vw - 56px)"
+            />
+          </ProjectCard>
+          <ProjectCard translationKey="hx">
+            <HxDiagram />
+          </ProjectCard>
+        </div>
       </section>
 
       <section className="mt-4">
