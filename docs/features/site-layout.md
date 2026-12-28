@@ -13,3 +13,9 @@ What every page of the site shares: the header, a single main heading, and its t
 - **R3** The header shows the brand "Pierre Payet", which links to Home, then the links "À propos", "Blog" and "Contact" ("About", "Blog", "Contact" in English) and the language switcher. On a narrow screen the links are in a menu, which lists "Accueil" ("Home") first.
   Example: the header of `/fr` reads "Pierre Payet À propos Blog Contact".
   Proof: by hand, because it is wording: a test would repeat the labels of the translation files.
+- **R4** A link or a button that has the keyboard focus shows an outline.
+  Example: pressing Tab until "Me contacter" on `/fr` draws a dark line around the button.
+  Proof: by hand, because the repository has no browser test tooling.
+- **R5** Nothing is animated for a visitor who asks their system for reduced motion.
+  Example: with `prefers-reduced-motion: reduce`, the arrow of "Me contacter" stays in place on hover; without it, the arrow slides to the right.
+  Proof: by hand, because the repository has no browser test tooling.
