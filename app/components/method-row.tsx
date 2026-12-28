@@ -21,7 +21,7 @@ export async function MethodRow({ translationKey }: Props) {
           {/* Outside the monospace text: the arrow is drawn in Saans. */}
           <span
             aria-hidden="true"
-            className="text-[15px] leading-none text-accent"
+            className="mr-1 text-[15px] leading-none text-accent"
           >
             →
           </span>{' '}
