@@ -7,9 +7,14 @@
   },
   "home": {
     "greeting": "Salut, moi c'est Pierre 👋",
-    "subtitle": "Fullstack Software Engineer - TypeScript / Node.js",
-    "intro": "Le développement web, c'est bien plus que du code, c'est donner vie à des idées. Je conçois des solutions sur-mesure, robustes et évolutives, en plaçant toujours les besoins métier au cœur de chaque décision technique.",
-    "moreInfo": "Plus d'information",
+    "subtitle": "Fullstack Software Engineer",
+    "tags": {
+      "stack": "TypeScript / Node.js",
+      "craft": "Software Craft",
+      "agents": "Workflows agentiques"
+    },
+    "intro": "L'ingénierie logicielle ne se résume pas à écrire du code\u00a0: il s'agit avant tout de répondre à des besoins concrets. Je conçois des solutions sur mesure, robustes et évolutives, en plaçant les enjeux métier au cœur des choix techniques. J'applique les principes du Software Craftsmanship au développement assisté par IA, en intégrant des agents à chaque étape du cycle de développement.",
+    "contactMe": "Me contacter",
     "articles": "Articles",
     "allArticles": "Tous les articles"
   },
