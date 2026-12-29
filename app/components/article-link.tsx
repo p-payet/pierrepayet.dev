@@ -26,6 +26,9 @@ export async function ArticleLink({
 }: Props) {
   if (variant === 'home') {
     const t = await getTranslations('categories');
+    const day = formatDate(date, locale);
+    // The meta line starts with the date.
+    const afterDay = articleMeta({ date, category }, locale, t).slice(day.length);
 
     return (
       <Link
@@ -36,7 +39,8 @@ export async function ArticleLink({
           {title}
         </h3>
         <span className="block mt-1.5 font-mono text-xs font-medium text-slate-600">
-          {articleMeta({ date, category }, locale, t)}
+          <time dateTime={date}>{day}</time>
+          {afterDay}
         </span>
         <p className="mt-2 text-base leading-[1.6] text-slate-700">{summary}</p>
       </Link>

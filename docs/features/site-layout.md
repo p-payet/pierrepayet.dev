@@ -7,10 +7,10 @@ What every page of the site shares: the header, a single main heading, and its t
 - **R1** Every page has exactly one `h1`. It belongs to the page: the header has none.
   Example: `/fr` has one `h1`, which starts with "Salut, moi c'est Pierre 👋"; `/fr/info` has one, "Information".
   Proof: `tests/headings.test.ts`
-- **R2** Every text of the site exists in both languages: `translations/fr.json` and `translations/en.json` have the same keys.
+- **R2** Every text of the translation files exists in both languages: `translations/fr.json` and `translations/en.json` have the same keys.
   Example: a key `home.hero.tags.craft` that only the French file has makes the test fail and name that key.
   Proof: `tests/translations.test.ts`
-- **R3** The header shows the brand "Pierre Payet", which links to Home, then the links "À propos", "Blog" and "Contact" ("About", "Blog", "Contact" in English) and the language switcher. On a narrow screen the links are in a menu, which lists "Accueil" ("Home") first.
+- **R3** The header shows the brand "Pierre Payet", which links to Home, then the links "À propos", "Blog" and "Contact" ("About", "Blog", "Contact" in English) and the language switcher. On a narrow screen the links are in a menu, which lists "Accueil" ("Home") first. A screen reader announces the switcher in the language of the page.
   Example: the header of `/fr` reads "Pierre Payet À propos Blog Contact".
   Proof: by hand, because it is wording: a test would repeat the labels of the translation files.
 - **R4** A link or a button that has the keyboard focus shows an outline.

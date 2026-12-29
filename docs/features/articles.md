@@ -16,3 +16,6 @@ The posts of the site, as Home and the Blog page list them. Home gives the visit
 - **R4** The Blog page shows the date of each post after "Publié le" ("Published on"), without its category.
   Example: the first row of `/fr/blog` shows `Publié le 23 avr. 2026`.
   Proof: `tests/articles.test.ts`
+- **R5** The date of each post, on Home and on the Blog page, is machine-readable: it carries the date in the file name of the post.
+  Example: `23 avr. 2026` is in a `<time>` whose `datetime` is `2026-04-23`.
+  Proof: `tests/articles.test.ts`

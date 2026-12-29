@@ -3,7 +3,8 @@
     "home": "Home",
     "info": "About",
     "blog": "Blog",
-    "contact": "Contact"
+    "contact": "Contact",
+    "language": "Language selection"
   },
   "home": {
     "greeting": "Hi, I'm Pierre 👋",
