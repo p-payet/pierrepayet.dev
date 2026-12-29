@@ -10,7 +10,7 @@ The four sections of Home that say why to trust Pierre with a project: the clien
 - **R2** The clients are names only, with no logo and no link, in a grid that has no empty cell: 3 columns, or 2 on a phone.
   Example: the six names take two rows of three at 1280px wide, and three rows of two at 390px.
   Proof: by hand, because the repository has no browser test tooling.
-- **R3** Each principle of "Ma façon de travailler" has a title, a text and a line that gives a proof of it. The title is left of the text, and above it on a phone. The section ends with a button to the Info page of the language.
+- **R3** Each principle of "Ma façon de travailler" has a title, a text and a line that gives a proof of it. The title is left of the text, and above it on a phone. The section ends with a button to the About page of the language.
   Example: "Le craft comme cadre" has the proof "Club de lecture hebdomadaire autour du Software Craftsmanship, animé chez Inicio."
   Proof: by hand, because it is wording and layout.
 - **R4** The reviews are quoted word for word from Malt, and `[…]` marks what is left out. A reviewer is named by first name, and by company when the review gives one, never by surname.
