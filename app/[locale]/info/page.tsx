@@ -28,7 +28,7 @@ export default async function InfoPage({ params }: Props) {
   return (
     <main>
       <PageHeader title={t('title')} />
-      <section className="pb-8 prose prose-lg">
+      <section className="pb-8 prose prose-lg max-w-none">
         {paragraphs.map((paragraph) => (
           <p key={paragraph}>{t(paragraph)}</p>
         ))}

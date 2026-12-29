@@ -103,7 +103,7 @@ export default async function Post(props: { params: Promise<Params> }) {
       </section>
 
       <section className="py-5">
-        <article className="prose prose-lg">
+        <article className="prose prose-lg max-w-none">
           <MDXRemote
             source={content}
             components={{
