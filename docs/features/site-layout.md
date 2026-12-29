@@ -1,6 +1,6 @@
 # Site layout
 
-What every page of the site shares: the header, a single main heading, and its text in French and in English. The visitor finds the same navigation on every page, and a screen reader or a search engine reads one title per page.
+What every page of the site shares: the header, the width of the content, a single main heading, and its text in French and in English. The visitor finds the same navigation on every page, and a screen reader or a search engine reads one title per page.
 
 ## Rules
 
@@ -18,4 +18,7 @@ What every page of the site shares: the header, a single main heading, and its t
   Proof: by hand, because the repository has no browser test tooling.
 - **R5** Nothing is animated for a visitor who asks their system for reduced motion.
   Example: with `prefers-reduced-motion: reduce`, the arrow of "Me contacter" stays in place on hover; without it, the arrow slides to the right.
+  Proof: by hand, because the repository has no browser test tooling.
+- **R6** The content of every page is centred and 768px wide. On a screen narrower than 800px, it takes the width of the screen minus 16px on each side. The header, the page and the footer have the same left and right edges, and the text of the About page and of the articles takes the whole width.
+  Example: the content is 768px wide on a 1440px screen, 736px on a 768px one and 358px on a 390px one.
   Proof: by hand, because the repository has no browser test tooling.

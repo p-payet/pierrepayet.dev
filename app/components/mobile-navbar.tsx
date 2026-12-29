@@ -48,7 +48,7 @@ export function MobileNavbar() {
   }, []);
 
   return (
-    <header className="flex pt-5 pb-10 px-4 justify-between sm:hidden">
+    <header className="flex pt-5 pb-10 justify-between sm:hidden">
       <Brand />
       <div className="flex items-center gap-2">
         <LanguageSwitcher />

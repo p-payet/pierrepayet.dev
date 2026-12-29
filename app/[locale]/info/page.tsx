@@ -26,9 +26,9 @@ export default async function InfoPage({ params }: Props) {
   const t = await getTranslations('info');
 
   return (
-    <main className="px-4 md:px-0">
+    <main>
       <PageHeader title={t('title')} />
-      <section className="pb-8 prose prose-lg">
+      <section className="pb-8 prose prose-lg max-w-none">
         {paragraphs.map((paragraph) => (
           <p key={paragraph}>{t(paragraph)}</p>
         ))}

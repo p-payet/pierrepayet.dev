@@ -33,7 +33,7 @@ export default async function Home({ params }: Props) {
   });
 
   return (
-    <main className="grid gap-14 pb-14 px-4 md:px-0">
+    <main className="grid gap-14 pb-14">
       <section>
         <div className="flex flex-wrap items-center gap-x-7 gap-y-4">
           <Avatar />
@@ -110,8 +110,8 @@ export default async function Home({ params }: Props) {
               alt={t('projects.ecotrace.preview')}
               width={1200}
               height={630}
-              // Two cards side by side from 592px, one card as wide as the page below.
-              sizes="(min-width: 592px) 304px, calc(100vw - 56px)"
+              // Two cards side by side from 592px, which stop growing at 800px. Below 592px, one card as wide as the page.
+              sizes="(min-width: 800px) 352px, (min-width: 592px) calc(50vw - 48px), calc(100vw - 56px)"
             />
           </ProjectCard>
           <ProjectCard translationKey="hx">
