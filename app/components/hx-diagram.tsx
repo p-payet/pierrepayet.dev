@@ -36,7 +36,8 @@ export async function HxDiagram() {
           })}
         </div>
       ))}
-      {/* The tighter tracking fits the caption in the 256px tile of a desktop, with nothing to spare.
+      {/* The tighter tracking fits the caption in the 248px tile of two cards side by side at their
+          narrowest, with nothing to spare.
           A system font draws the `↺`: where it is wider, `nowrap` lets the line use the padding. */}
       <span className="mt-1 text-center font-mono tracking-tighter whitespace-nowrap text-slate-400">
         {t('caption')}
