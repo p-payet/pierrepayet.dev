@@ -12,7 +12,7 @@ The page "À propos" ("About" in English), at `/fr/info` and `/en/info`. It tell
   Proof: by hand, because it is wording: a test would repeat the translation files.
 - **R3** The button under the text is outlined, without an arrow, and opens the CV of the language in a new tab.
   Example: "Voir mon CV" on `/fr/info` opens the PDF whose name ends in `-FR.pdf`; "View my CV" on `/en/info` opens the one in `-EN.pdf`.
-  Proof: by hand, because it is the arrangement of a static page.
+  Proof: by hand, because the page only places the button that `tests/hero.test.ts` checks on Home.
 - **R4** The experiences come last, the latest first, under a heading with the square in the accent colour. Each has its logo, the company, the role, and its dates with the duration.
   Example: under "Expériences", `/fr/info` lists Sanofi first and Orange last.
   Proof: by hand, because it is content and layout.
