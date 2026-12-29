@@ -143,12 +143,13 @@ export default async function LocaleLayout({
         )}
       >
         <NextIntlClientProvider messages={messages}>
-          <div className="max-w-2xl lg:max-w-xl mx-auto">
+          {/* 50rem: a column of 768px, and 16px on each side that a narrow screen keeps. */}
+          <div className="mx-auto max-w-[50rem] px-4">
             <Navbar />
             <MobileNavbar />
 
             {children}
-            <footer className="px-4 md:px-0 border-t border-slate-200 py-8 text-slate-700 font-mono text-xs tracking-tight flex justify-between">
+            <footer className="border-t border-slate-200 py-8 text-slate-700 font-mono text-xs tracking-tight flex justify-between">
               <p>
                 © {currentYear !== creationYear ? `${creationYear} - ` : ''}{' '}
                 {`${currentYear} /`} Pierre Payet

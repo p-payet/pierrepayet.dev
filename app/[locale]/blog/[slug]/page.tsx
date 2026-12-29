@@ -87,7 +87,7 @@ export default async function Post(props: { params: Promise<Params> }) {
   const dateLocale = locale === 'fr' ? 'fr-FR' : 'en-US';
 
   return (
-    <main className="px-4 md:px-0">
+    <main>
       <section>
         <h1 className="font-semibold tracking-tight text-4xl text-slate-900">
           {meta.title}

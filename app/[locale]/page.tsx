@@ -33,7 +33,7 @@ export default async function Home({ params }: Props) {
   });
 
   return (
-    <main className="grid gap-14 pb-14 px-4 md:px-0">
+    <main className="grid gap-14 pb-14">
       <section>
         <div className="flex flex-wrap items-center gap-x-7 gap-y-4">
           <Avatar />

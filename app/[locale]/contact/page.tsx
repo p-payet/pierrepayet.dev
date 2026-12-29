@@ -15,7 +15,7 @@ export default async function ContactPage({ params }: Props) {
   const t = await getTranslations('contact');
 
   return (
-    <main className="px-4 md:px-0">
+    <main>
       <PageHeader title={t('title')} />
       <section className="pb-8">
         <p className="text-lg mb-4">{t('description')}</p>

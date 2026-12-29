@@ -19,7 +19,7 @@ export default async function Page({ params }: Props) {
   });
 
   return (
-    <main className="px-4 md:px-0">
+    <main>
       <PageHeader title={t('title')} />
       <section className="divide-y">
         {posts.map((post) => {

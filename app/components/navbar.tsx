@@ -18,7 +18,7 @@ export function Navbar() {
   ];
 
   return (
-    <header className="pt-8 md:pt-16 pb-16 px-4 md:px-0 justify-between hidden sm:flex">
+    <header className="pt-8 md:pt-16 pb-16 justify-between hidden sm:flex">
       <Brand />
       <nav className="flex items-center gap-6">
         {menuItems.map((menuItem) => {
