@@ -90,6 +90,13 @@ export function mainOf(html: string): string {
   return main[0];
 }
 
+/** The `<footer>` element of a page. */
+export function footerOf(html: string): string {
+  const footer = html.match(/<footer\b[\s\S]*<\/footer>/);
+  if (!footer) throw new Error('The page has no <footer> element.');
+  return footer[0];
+}
+
 /** The links, in the order of the page, each with its text and its attributes. */
 export function linksOf(
   html: string
