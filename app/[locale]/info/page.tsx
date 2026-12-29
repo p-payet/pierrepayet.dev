@@ -1,13 +1,23 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import experiences from '@/app/data/experiences';
 import { PageHeader } from '@/app/components/page-header';
-import { Title } from '@/app/components/title';
+import { SectionTitle } from '@/app/components/section-title';
 import { Experience } from '@/app/components/experience';
 import { CVButton } from '@/app/components/cv-button';
 
 type Props = {
   params: Promise<{ locale: string }>;
 };
+
+const paragraphs = [
+  'paragraph1',
+  'paragraph2',
+  'paragraph3',
+  'paragraph4',
+  'paragraph5',
+  'paragraph6',
+  'paragraph7',
+] as const;
 
 export default async function InfoPage({ params }: Props) {
   const { locale } = await params;
@@ -19,20 +29,18 @@ export default async function InfoPage({ params }: Props) {
     <main className="px-4 md:px-0">
       <PageHeader title={t('title')} />
       <section className="pb-8 prose prose-lg">
-        <p>{t('paragraph1')}</p>
-        <p>{t('paragraph2')}</p>
-        <p>{t('paragraph3')}</p>
-        <p>{t('paragraph4')}</p>
+        {paragraphs.map((paragraph) => (
+          <p key={paragraph}>{t(paragraph)}</p>
+        ))}
       </section>
 
-      <CVButton locale={locale} />
+      <CVButton locale={locale} variant="secondary" />
 
-      <section className="pt-5 pb-16">
-        <Title as="h2" variant="secondary" className="mb-4 mt-8">
-          {t('experiences')}
-        </Title>
+      <section className="pt-13 pb-16">
+        <SectionTitle>{t('experiences')}</SectionTitle>
 
-        <div className="divide-y divide-slate-200">
+        {/* -mt-4: with the padding of the first row, its logo is 32px below the heading. */}
+        <div className="-mt-4 divide-y divide-slate-200">
           {experiences.map((experience) => (
             <Experience
               key={experience.company}

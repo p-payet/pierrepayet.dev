@@ -27,8 +27,8 @@ test('the h1 of Home is the greeting', () => {
   );
 });
 
-test('the h1 of the Info page is its title', () => {
-  assert.deepEqual(textsOf(page('/fr/info'), 'h1'), ['Information']);
+test('the h1 of the About page is its title', () => {
+  assert.deepEqual(textsOf(page('/fr/info'), 'h1'), ['À propos']);
 });
 
 test('the error pages have exactly one h1', () => {
