@@ -13,12 +13,12 @@ const link = (route: string, label: string) => {
 
 test('the CV button of Home opens the CV of the locale in a new tab', () => {
   const examples = [
-    ['/fr', 'Voir mon CV', 'FR'],
-    ['/en', 'View my CV', 'EN'],
+    ['/fr', 'Voir mon CV', '↗ (nouvel onglet)', 'FR'],
+    ['/en', 'View my CV', '↗ (new tab)', 'EN'],
   ];
-  examples.forEach(([route, label, language]) => {
+  examples.forEach(([route, label, newTab, language]) => {
     const { text, attributes } = link(route, label);
-    assert.equal(text, label);
+    assert.equal(text, `${label}${newTab}`);
     assert.equal(
       attributes.href,
       `/cv/CV-Pierre-Payet-fullstack-software-engineer-${language}.pdf`

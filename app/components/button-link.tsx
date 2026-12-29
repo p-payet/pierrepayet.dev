@@ -1,13 +1,13 @@
 import Link from 'next/link';
 import clsx from 'clsx';
+import { NewTabLabel } from '@/app/components/new-tab-label';
 
 interface Props {
-  children: React.ReactNode;
+  children: string;
   href: string;
-  /** The look only: `primary` is the black pill with a `→`, `secondary` the outlined one. */
+  /** `primary` is the black pill, `secondary` the outlined one. */
   variant?: 'primary' | 'secondary';
-  newTab?: boolean;
-  /** Ends a `secondary` button with a `↗`, for a link that leaves the site. */
+  /** Opens a new tab, and ends with a `↗` instead of the `→` of a `primary` button. */
   external?: boolean;
   className?: string;
 }
@@ -25,34 +25,12 @@ export function ButtonLink({
   children,
   href,
   variant = 'primary',
-  newTab = false,
   external = false,
   className,
 }: Props) {
   const classes = clsx(classNames[variant], className);
-  const content =
-    variant === 'primary' ? (
-      <>
-        {children}{' '}
-        <span className="inline-block group-hover:translate-x-2 transition-transform">
-          →
-        </span>
-      </>
-    ) : (
-      <>
-        {children}
-        {external && (
-          <span
-            aria-hidden="true"
-            className="inline-block ml-1.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
-          >
-            ↗
-          </span>
-        )}
-      </>
-    );
 
-  if (newTab || external) {
+  if (external) {
     return (
       <a
         href={href}
@@ -60,14 +38,22 @@ export function ButtonLink({
         rel="noopener noreferrer"
         className={classes}
       >
-        {content}
+        <NewTabLabel>{children}</NewTabLabel>
       </a>
     );
   }
 
   return (
     <Link href={href} className={classes}>
-      {content}
+      {children}
+      {variant === 'primary' && (
+        <>
+          {' '}
+          <span className="inline-block group-hover:translate-x-2 transition-transform">
+            →
+          </span>
+        </>
+      )}
     </Link>
   );
 }

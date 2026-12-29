@@ -105,6 +105,9 @@
   "blog": {
     "title": "Articles"
   },
+  "links": {
+    "newTab": "(nouvel onglet)"
+  },
   "footer": {
     "viewSource": "Voir le code source",
     "shoutout": "S/O Alex Pate"

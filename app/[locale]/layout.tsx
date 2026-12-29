@@ -1,6 +1,5 @@
 import '@/app/assets/globals.css';
 import { Metadata } from 'next';
-import Link from 'next/link';
 import localFont from 'next/font/local';
 import { JetBrains_Mono } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next';
@@ -11,6 +10,7 @@ import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { Navbar } from '@/app/components/navbar';
 import { MobileNavbar } from '@/app/components/mobile-navbar';
+import { NewTabLabel } from '@/app/components/new-tab-label';
 import { routing } from '@/i18n/routing';
 import { Locale } from '@/i18n/config';
 
@@ -149,23 +149,31 @@ export default async function LocaleLayout({
             <MobileNavbar />
 
             {children}
-            <footer className="border-t border-slate-200 py-8 text-slate-700 font-mono text-xs tracking-tight flex justify-between">
+            <footer className="border-t border-slate-200 py-8 text-slate-700 font-mono text-xs tracking-tight flex justify-between gap-x-4">
               <p>
                 © {currentYear !== creationYear ? `${creationYear} - ` : ''}{' '}
                 {`${currentYear} /`} Pierre Payet
               </p>
-              <p>
-                <Link
+              {/* 12ch: "Voir le code" on one line, so that the footer has two lines at most on a phone. */}
+              <p className="min-w-[12ch]">
+                <a
                   href="https://github.com/p-payet/pierrepayet.dev"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  className="group"
                 >
-                  {footer.viewSource}
-                </Link>
+                  <NewTabLabel>{footer.viewSource}</NewTabLabel>
+                </a>
               </p>
               <p>
-                <Link href="https://github.com/alexpate/www" target="_blank">
-                  {footer.shoutout}
-                </Link>
+                <a
+                  href="https://github.com/alexpate/www"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group"
+                >
+                  <NewTabLabel>{footer.shoutout}</NewTabLabel>
+                </a>
               </p>
             </footer>
           </div>
