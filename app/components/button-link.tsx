@@ -4,7 +4,7 @@ import clsx from 'clsx';
 interface Props {
   children: React.ReactNode;
   href: string;
-  /** `primary` has an arrow and stays on the site; `secondary` opens something outside the pages. */
+  /** The look only: `primary` is the black pill with a `→`, `secondary` the outlined one. */
   variant?: 'primary' | 'secondary';
   newTab?: boolean;
   /** Ends a `secondary` button with a `↗`, for a link that leaves the site. */
