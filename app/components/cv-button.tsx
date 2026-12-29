@@ -13,7 +13,7 @@ export async function CVButton({ locale, variant }: Props) {
   const cvFileName = `CV-Pierre-Payet-fullstack-software-engineer-${locale === 'fr' ? 'FR' : 'EN'}.pdf`;
 
   return (
-    <ButtonLink href={`/cv/${cvFileName}`} variant={variant} newTab>
+    <ButtonLink href={`/cv/${cvFileName}`} variant={variant} external>
       {t('viewCV')}
     </ButtonLink>
   );

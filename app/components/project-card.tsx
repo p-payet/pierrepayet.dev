@@ -1,5 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import clsx from 'clsx';
+import { NewTabLabel } from '@/app/components/new-tab-label';
 
 interface Props {
   /** A key of `home.projects` in the translation files. */
@@ -19,15 +20,7 @@ export async function ProjectCard({ translationKey, href, children }: Props) {
     <>
       {children}
       <h3 className="mx-1 mt-4 font-semibold text-xl leading-[1.3] tracking-[-0.02em] text-slate-950">
-        {t('name')}
-        {href && (
-          <span
-            aria-hidden="true"
-            className="inline-block ml-1.5 text-[0.8em] leading-none text-accent group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform duration-200"
-          >
-            ↗
-          </span>
-        )}
+        {href ? <NewTabLabel accent>{t('name')}</NewTabLabel> : t('name')}
       </h3>
       <p className="mx-1 mt-1.5 text-[15px] leading-[1.6] text-slate-700">
         {t.rich('description', {
