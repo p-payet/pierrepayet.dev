@@ -2,13 +2,15 @@
 
 import { useEffect, useRef, useCallback } from 'react';
 import { useTranslations } from 'next-intl';
-import { Link } from '@/i18n/navigation';
+import { Link, usePathname } from '@/i18n/navigation';
+import { isCurrentPage } from '@/lib/current-page';
 import { Brand } from './brand';
 import { LanguageSwitcher } from './language-switcher';
 
 export function MobileNavbar() {
   const checkboxRef = useRef<HTMLInputElement>(null);
   const t = useTranslations('navigation');
+  const pathname = usePathname();
 
   const menuItems = [
     { title: t('home'), href: '/' },
@@ -65,13 +67,25 @@ export function MobileNavbar() {
           <div className="fixed top-0 right-0 z-40 h-full w-full translate-x-full overflow-y-auto overscroll-y-none transition duration-500 peer-checked:translate-x-0">
             <nav className="float-right min-h-full w-[85%] bg-white px-6 pt-12 shadow-2xl">
               <ul className="mt-5">
-                {menuItems.map((menuItem) => (
-                  <li key={menuItem.title} className="text-lg mb-5">
-                    <Link href={menuItem.href} onClick={handleLinkClick}>
-                      {menuItem.title}
-                    </Link>
-                  </li>
-                ))}
+                {menuItems.map((menuItem) => {
+                  const isCurrent = isCurrentPage(pathname, menuItem.href);
+                  return (
+                    <li key={menuItem.title} className="text-lg mb-5">
+                      <Link
+                        href={menuItem.href}
+                        onClick={handleLinkClick}
+                        aria-current={isCurrent ? 'page' : undefined}
+                        className={
+                          isCurrent
+                            ? 'underline decoration-2 decoration-accent underline-offset-8'
+                            : undefined
+                        }
+                      >
+                        {menuItem.title}
+                      </Link>
+                    </li>
+                  );
+                })}
               </ul>
             </nav>
           </div>
