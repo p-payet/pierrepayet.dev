@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import { useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { usePathname, useRouter } from '@/i18n/navigation';
 import { locales, type Locale } from '@/i18n/config';
 
@@ -17,6 +17,7 @@ interface LanguageSwitcherProps {
 
 export function LanguageSwitcher({ className = '' }: LanguageSwitcherProps) {
   const currentLocale = useLocale() as Locale;
+  const t = useTranslations('navigation');
   const router = useRouter();
   const pathname = usePathname();
 
@@ -30,7 +31,7 @@ export function LanguageSwitcher({ className = '' }: LanguageSwitcherProps) {
     <div
       className={`inline-flex items-center gap-0.5 rounded-md bg-slate-100 p-0.5 ${className}`}
       role="group"
-      aria-label="Language selection"
+      aria-label={t('language')}
     >
       {locales.map((locale) => {
         const isActive = locale === currentLocale;

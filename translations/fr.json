@@ -3,7 +3,8 @@
     "home": "Accueil",
     "info": "À propos",
     "blog": "Blog",
-    "contact": "Contact"
+    "contact": "Contact",
+    "language": "Choix de la langue"
   },
   "home": {
     "greeting": "Salut, moi c'est Pierre 👋",
