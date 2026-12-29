@@ -12,6 +12,11 @@ How to get this site running locally:
 - To build the site for production: `pnpm build`
 - The site should now be running at http://localhost:3000
 
+## Documentation
+
+- [AGENTS.md](AGENTS.md): the commands and the conventions for working on the code
+- [docs/features/](docs/features/): what the site does, as numbered rules
+
 ## Package manager security
 
 This project uses pnpm with three security controls to protect against supply chain attacks:

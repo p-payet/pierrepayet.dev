@@ -1,22 +1,80 @@
 {
   "navigation": {
     "home": "Accueil",
-    "info": "Information",
+    "info": "À propos",
     "blog": "Blog",
     "contact": "Contact"
   },
   "home": {
     "greeting": "Salut, moi c'est Pierre 👋",
-    "subtitle": "Fullstack Software Engineer - TypeScript / Node.js",
-    "intro": "Le développement web, c'est bien plus que du code, c'est donner vie à des idées. Je conçois des solutions sur-mesure, robustes et évolutives, en plaçant toujours les besoins métier au cœur de chaque décision technique.",
-    "moreInfo": "Plus d'information",
-    "latestArticles": "Derniers articles",
-    "viewMoreArticles": "Voir plus d'articles",
-    "latestLinkedIn": "Derniers posts LinkedIn"
+    "subtitle": "Fullstack Software Engineer",
+    "tags": {
+      "stack": "TypeScript / Node.js",
+      "craft": "Software Craft",
+      "agents": "Workflows agentiques"
+    },
+    "intro": "L'ingénierie logicielle ne se résume pas à écrire du code\u00a0: il s'agit avant tout de répondre à des besoins concrets. Je conçois des solutions sur mesure, robustes et évolutives, en plaçant les enjeux métier au cœur des choix techniques. J'applique les principes du Software Craftsmanship au développement assisté par IA, en intégrant des agents à chaque étape du cycle de développement.",
+    "contactMe": "Me contacter",
+    "clients": "J'ai livré pour",
+    "method": {
+      "title": "Ma façon de travailler",
+      "craft": {
+        "title": "Le craft comme cadre",
+        "text": "Domain-Driven Design, architecture hexagonale, Test-Driven Development. Je cherche à concevoir des architectures et du code de qualité, faciles à faire évoluer, avec des conventions claires pour les humains comme pour les agents.",
+        "proof": "Club de lecture hebdomadaire autour du Software Craftsmanship, animé chez Inicio."
+      },
+      "agents": {
+        "title": "Des agents IA sur rails",
+        "text": "Chaque tâche suit un processus défini, de la recherche à la pull request. Les décisions structurantes restent humaines, et rien n'est livré sans passer des vérifications déterministes\u00a0: lint, typage, tests, build.",
+        "proof": "<strong>hx</strong>, mon harness personnel que j'utilise avec Claude Code\u00a0: plus de 90 exécutions ayant abouti à des changements intégrés."
+      },
+      "ownership": {
+        "title": "Une prise en charge de bout en bout",
+        "text": "Du recueil du besoin à la mise en production, en lien direct avec les équipes produit, design et métier. L'IA accélère l'exécution, mais ne remplace ni mon expertise ni mon jugement ni ma validation.",
+        "proof": "Chez Inicio\u00a0: réduction du temps de chargement de la page produit principale, d'environ 4 secondes à moins d'une seconde."
+      },
+      "background": "Mon parcours et mes expériences"
+    },
+    "projects": {
+      "title": "Ce que je construis",
+      "ecotrace": {
+        "name": "Ecotrace",
+        "preview": "Aperçu d'Ecotrace\u00a0: le coût environnemental d'un vêtement, avant de l'acheter, avec une note de A à E",
+        "description": "Une extension de navigateur qui affiche le coût environnemental d'un vêtement sur sa page produit\u00a0: une lettre de A à E, calculée selon la méthode officielle Ecobalyse.",
+        "stack": "TypeScript · Svelte · WXT",
+        "status": "En ligne sur Chrome et Firefox"
+      },
+      "hx": {
+        "name": "hx",
+        "diagram": "Les étapes de hx\u00a0: spec, slices, implement, evaluate, ship, close, avec une correction tant que le verdict échoue",
+        "caption": "↺ correction tant que le verdict échoue",
+        "description": "Mon harness personnel, sous forme de skills Claude Code. Il mène une tâche jusqu'à une pull request, évaluée par un agent indépendant par rapport à une <em>Definition of Done</em>, et journalise chaque étape pour mesurer le workflow lui-même.",
+        "stack": "Claude Code · JavaScript · Shell",
+        "status": "Dépôt privé pour l'instant"
+      }
+    },
+    "testimonials": {
+      "title": "Ce qu'en disent mes clients",
+      "klee": {
+        "quote": "<mark>«\u00a0</mark>Il a su s'intégrer à l'équipe agile, s'approprier ce projet complexe (multi techno, déploiement lourd, système en production avec des milliers d'utilisateurs quotidiens), réaliser ses développements en posant des questions pertinentes et avec un très bon niveau de qualité.<mark>\u00a0»</mark>",
+        "caption": "Boris, Klee Conseil et Intégration · mission Métropole de Lyon · nov. 2023"
+      },
+      "tao": {
+        "quote": "<mark>«\u00a0</mark>Le code de Pierre est propre et bien commenté, il met un point d'honneur à aller au bout des choses et à s'adapter aux changements de directions.<mark>\u00a0»</mark>",
+        "caption": "Tao, client Malt · janv. 2022"
+      },
+      "singleQuote": {
+        "quote": "<mark>«\u00a0</mark>Respect du cahier des charges et des délais, communication régulière sur l'avancement, qualité du code au rendez-vous […]. Bref, Pierre a fourni un travail irréprochable de A à Z.<mark>\u00a0»</mark>",
+        "caption": "Boris, Single Quote · nov. 2021"
+      },
+      "readOnMalt": "Lire les avis sur Malt"
+    },
+    "articles": "Articles",
+    "allArticles": "Tous les articles"
   },
-  "linkedinPosts": {
-    "superMalter": "De \"Super Malter\" à une nouvelle aventure chez Inicio.",
-    "gildedRose": "Publication de l'article sur le kata Gilded Rose."
+  "categories": {
+    "craft": "Craft",
+    "security": "Sécurité"
   },
   "info": {
     "title": "Information",
