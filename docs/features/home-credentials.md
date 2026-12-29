@@ -19,7 +19,7 @@ The four sections of Home that say why to trust Pierre with a project: the clien
 - **R5** The reviews were written in French: in English, the caption of each one says that it is translated.
   Example: "Tao, Malt client · Jan 2022 · Translated from French".
   Proof: by hand, because it is wording: a test would repeat the translation file.
-- **R6** Every link of Home that leaves the site opens in a new tab. The button under the reviews goes to Pierre's Malt profile.
+- **R6** Every link of Home that leaves the site opens in a new tab, with the arrow of [such a link](site-layout.md). The button under the reviews goes to Pierre's Malt profile.
   Example: "Lire les avis sur Malt" on `/fr` opens `https://www.malt.fr/profile/pierrepayet` in a new tab.
   Proof: `tests/external-links.test.ts`
 - **R7** "Ce que je construis" shows two cards, Ecotrace then hx, side by side with the same height, and stacked on a phone. Each has a visual, a name, a description, its technologies and its status.

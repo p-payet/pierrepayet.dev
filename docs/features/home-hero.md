@@ -13,6 +13,6 @@ The top of the Home page. It tells the visitor who Pierre is and what kind of wo
 - **R3** The first button goes to the Contact page of the language.
   Example: "Me contacter" on `/fr` goes to `/fr/contact`; "Contact me" on `/en` goes to `/en/contact`.
   Proof: `tests/hero.test.ts`
-- **R4** The second button opens the CV of the language in a new tab.
+- **R4** The second button opens the CV of the language in a new tab, with the arrow of [such a link](site-layout.md).
   Example: "Voir mon CV" on `/fr` opens the PDF whose name ends in `-FR.pdf`; "View my CV" on `/en` opens the one in `-EN.pdf`.
   Proof: `tests/hero.test.ts`
