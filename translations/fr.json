@@ -80,12 +80,12 @@
   "info": {
     "title": "À propos",
     "paragraph1": "Je suis Pierre, ingénieur logiciel full-stack basé à Lyon.",
-    "paragraph2": "J'aime comprendre les problèmes auxquels un produit cherche à répondre et concevoir des solutions techniques adaptées. Mon parcours m'a amené à travailler dans des contextes variés — startups, secteur public, médias et industrie pharmaceutique — sur des produits et des problématiques très différents.",
-    "paragraph3": "Je travaille principalement avec <strong>TypeScript et Node.js</strong>. J'interviens sur l'ensemble du développement, de la compréhension du besoin à la mise en production\u00a0: exploration des solutions, conception technique, développement et suivi des fonctionnalités.",
-    "paragraph4": "Je porte une attention particulière à la <strong>qualité du code et à la conception logicielle</strong>. Le Software Craftsmanship, le Domain-Driven Design, les architectures évolutives et les tests font partie des sujets qui guident ma pratique. Je cherche avant tout à produire un code compréhensible, fiable et qui reste facile à faire évoluer.",
+    "paragraph2": "J'aime comprendre les problèmes auxquels un produit cherche à répondre et concevoir des solutions techniques adaptées. Mon parcours m'a amené à travailler dans des contextes variés, startups, secteur public, médias et industrie pharmaceutique, sur des produits et des problématiques très différents.",
+    "paragraph3": "Je travaille principalement avec TypeScript et Node.js. J'interviens sur l'ensemble du développement, de la compréhension du besoin à la mise en production\u00a0: exploration des solutions, conception technique, développement et suivi des fonctionnalités.",
+    "paragraph4": "Je porte une attention particulière à la qualité du code et à la conception logicielle. Le Software Craftsmanship, le Domain-Driven Design, les architectures évolutives et les tests font partie des sujets qui guident ma pratique. Je cherche avant tout à produire un code compréhensible, fiable et qui reste facile à faire évoluer.",
     "paragraph5": "J'explore également les nouvelles façons de développer avec l'IA. J'utilise quotidiennement des outils comme Claude Code, intégrés à des workflows agentiques structurés. Je m'intéresse autant à la manière de les piloter qu'à ce qu'ils permettent de réaliser\u00a0: déléguer davantage d'implémentation, consacrer plus de temps à la conception et garder la maîtrise des choix techniques comme du résultat.",
     "paragraph6": "En dehors du développement, j'aime apprendre, expérimenter et échanger avec d'autres personnes qui s'intéressent à la conception et à la qualité logicielle.",
-    "paragraph7": "<strong>Ce qui me plaît dans ce métier\u00a0: comprendre un problème, trouver une solution pertinente et la mener jusqu'au bout.</strong>",
+    "paragraph7": "Ce qui me plaît dans ce métier\u00a0: comprendre un problème, trouver une solution pertinente et la mener jusqu'au bout.",
     "viewCV": "Voir mon CV",
     "experiences": "Expériences"
   },

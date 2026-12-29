@@ -30,11 +30,7 @@ export default async function InfoPage({ params }: Props) {
       <PageHeader title={t('title')} />
       <section className="pb-8 prose prose-lg">
         {paragraphs.map((paragraph) => (
-          <p key={paragraph}>
-            {t.rich(paragraph, {
-              strong: (chunks) => <strong>{chunks}</strong>,
-            })}
-          </p>
+          <p key={paragraph}>{t(paragraph)}</p>
         ))}
       </section>
 
