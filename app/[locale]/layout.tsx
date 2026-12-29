@@ -154,7 +154,8 @@ export default async function LocaleLayout({
                 © {currentYear !== creationYear ? `${creationYear} - ` : ''}{' '}
                 {`${currentYear} /`} Pierre Payet
               </p>
-              <p>
+              {/* 12ch: "Voir le code" on one line, so that the footer has two lines at most on a phone. */}
+              <p className="min-w-[12ch]">
                 <a
                   href="https://github.com/p-payet/pierrepayet.dev"
                   target="_blank"
