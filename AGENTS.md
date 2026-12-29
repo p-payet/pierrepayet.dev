@@ -14,7 +14,7 @@ Personal site: Next.js App Router, next-intl (French and English), Tailwind. The
 - The runner is Node's own, with no dependency. Test files are `tests/**/*.test.ts`, and their helpers are in `tests/helpers/`.
 - A test asserts on what is served or stored: the prerendered HTML (through `tests/helpers/html.ts`), the translation files, the content files. There is no component test.
 - Imports are relative paths that end in `.ts`. Node does not resolve the `@/` alias, so a module that a test imports has relative imports only.
-- The type check of `pnpm build` covers the test files, with the `es5` target of `tsconfig.json`: no spread and no `for...of` on an iterator (use `Array.from`), no `s` or `u` flag on a regular expression.
+- The type check of `pnpm build` covers the test files.
 - The `test` script turns off Node's `MODULE_TYPELESS_PACKAGE_JSON` warning: `package.json` has no `type`, and Node finds by itself that the `.ts` files are ES modules.
 
 ## Documents
