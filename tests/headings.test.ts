@@ -30,3 +30,10 @@ test('the h1 of Home is the greeting', () => {
 test('the h1 of the Info page is its title', () => {
   assert.deepEqual(textsOf(page('/fr/info'), 'h1'), ['Information']);
 });
+
+test('the error pages have exactly one h1', () => {
+  // They are outside the locales, so `routes()` does not list them.
+  ['/_not-found', '/_global-error'].forEach((route) => {
+    assert.equal(textsOf(page(route), 'h1').length, 1, route);
+  });
+});
