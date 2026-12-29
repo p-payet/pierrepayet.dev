@@ -35,9 +35,27 @@ export function page(route: string): string {
       `No prerendered page for ${route}: run "pnpm build" before "pnpm test".`
     );
   }
-  return readFileSync(fileOf(route), 'utf8')
-    .replace(/<script\b[\s\S]*?<\/script>/g, '')
-    .replace(/<!--[\s\S]*?-->/g, '');
+  return without(
+    without(
+      readFileSync(fileOf(route), 'utf8'),
+      /<script\b[\s\S]*?<\/script\b[^>]*>/gi
+    ),
+    /<!--[\s\S]*?--!?>/g
+  );
+}
+
+/**
+ * The text without any match of the pattern. One removal can join its two sides into a new match
+ * (`<scr<script></script>ipt>`), so it removes again until nothing is left to remove.
+ */
+function without(text: string, pattern: RegExp): string {
+  let rest = text;
+  let before: string;
+  do {
+    before = rest;
+    rest = rest.replace(pattern, '');
+  } while (rest !== before);
+  return rest;
 }
 
 const entities: Record<string, string> = {
@@ -51,8 +69,7 @@ const entities: Record<string, string> = {
 
 /** The visible text: tags removed, ordinary whitespace collapsed, non-breaking spaces kept. */
 export function textOf(html: string): string {
-  return html
-    .replace(/<[^>]+>/g, '')
+  return without(html, /<[^>]+>/g)
     .replace(/&#x27;|&quot;|&lt;|&gt;|&nbsp;|&amp;/g, (entity) => entities[entity])
     .replace(/[ \t\r\n]+/g, ' ')
     .trim();
