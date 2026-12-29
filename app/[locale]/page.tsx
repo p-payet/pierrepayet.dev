@@ -110,8 +110,8 @@ export default async function Home({ params }: Props) {
               alt={t('projects.ecotrace.preview')}
               width={1200}
               height={630}
-              // Two cards side by side from 592px, one card as wide as the page below.
-              sizes="(min-width: 592px) 304px, calc(100vw - 56px)"
+              // Two cards side by side from 592px, which stop growing at 800px. Below 592px, one card as wide as the page.
+              sizes="(min-width: 800px) 352px, (min-width: 592px) calc(50vw - 48px), calc(100vw - 56px)"
             />
           </ProjectCard>
           <ProjectCard translationKey="hx">
